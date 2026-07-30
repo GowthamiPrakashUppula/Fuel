@@ -49,7 +49,7 @@ export default function OnboardingFlow({ onComplete }) {
     if (!isStepValid()) return;
 
     if (stepIndex === totalSteps - 1) {
-      console.log("Onboarding data:", answers);
+      console.log("Onboarding data-->", answers);
       onComplete?.(answers);
       return;
     }
