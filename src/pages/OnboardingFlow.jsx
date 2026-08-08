@@ -506,8 +506,7 @@ export default function OnboardingFlow() {
 
   const goNext = () => {
     if (stepIndex === totalSteps - 1) {
-      console.log("Onboarding data:", answers);
-      onComplete?.(answers);
+      submitOnboarding();
       return;
     }
     setStepIndex((prev) => prev + 1);
